@@ -1,0 +1,21 @@
+Question 1 :- Difference b/w HTML & HTML5?
+
+Ans :- 
+
+    1. HTML :-
+
+                         -> HTML is a Hyper Text Markup Language. It's a html older version.
+                         -> Requires external plugins (flash and Silverlight) for audio or video.
+                         -> There are a genric tags in html.
+                         -> Not optimized for mobile.
+                         -> Basic input types only (text, password, etc.).
+                         -> Slower due to reliance on plugins.
+
+    2. HTML5 :- 
+        
+                        -> HTML5 is a html letest version.
+                        -> It's add a new tag <audio> or <video> so no need to requires external plugins.
+                        -> There are a add new semantic elements.
+                        -> Designed with mobile-first and responsive design in mind.
+                        -> New input types: email, date, range, color, etc.
+                        -> Faster, lightweight, and supports modern browsers.

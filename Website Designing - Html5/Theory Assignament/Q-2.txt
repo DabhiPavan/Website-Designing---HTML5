@@ -1,0 +1,31 @@
+Question 2: What are the additional tags used in HTML5? 
+
+Ans :-
+ 
+    1. Semantic Tag :-
+
+        <header>   –  Defines the top section or header of a page.
+        <nav>         –  Defines navigation links.
+        <section>  –  Represents a section of content.
+        <article>    –  Represents independent, self-contained content.
+        <aside>      –  Defines side content like a sidebar.
+        <footer>    –  Defines the bottom section or footer of a page.
+        <main>       –  Specifies the main content area of a page.
+        <mark>       –  Highlights or marks text.
+        <time>        –  Represents date and time.
+
+    2. Multimedia Tag :-
+
+        <audio>   –  Embeds audio files
+        <video>   –  Embeds video files
+        <source> –  Specifies multiple media sources for <audio> or <video>
+        <track>    –  Adds subtitles or captions to videos
+        <canvas> –  Used for 2D drawing and graphics
+        <svg>        –  Scalable Vector Graphics for shapes and drawings.
+
+    3. Form-Related Tags :- 
+
+        <datalist>    –  Provides autocomplete options for input fields.
+        <output>     –  Displays the result of a calculation.
+        <progress>  –  Shows progress of a task.
+        <meter>       –   Displays a measurement within a range.

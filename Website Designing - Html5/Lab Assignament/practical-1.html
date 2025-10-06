@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Audio, Video, Canvas & SVG Example</title>
+</head>
+<body>
+    <h2>1. Audio Example</h2>
+    <audio controls muted loop autoplay>
+        <source src="sample-audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio tag.
+    </audio>
+
+    <h2>2. Video Example</h2>
+    <video style="width: auto; height: 500px;" controls muted loop autoplay>
+        <source src="1.mp4" type="video/mp4" class="M1">
+        Your browser does not support the video tag.
+    </video>
+
+    <h2>3. Canvas Example</h2>
+    <canvas id="myCanvas" width="300" height="200" style="border:1px solid black;"></canvas>
+    <script>
+        let c = document.getElementById("myCanvas");
+        let ctx = c.getContext("2d");
+
+        // rectangle
+        ctx.fillStyle = "blue";
+        ctx.fillRect(70, 70, 70, 70);
+
+        // circle
+        ctx.beginPath();
+        ctx.arc(200, 80, 40, 0, 2 * Math.PI);
+        ctx.fillStyle = "grey";
+        ctx.fill();
+
+        // line
+        ctx.beginPath();
+        ctx.moveTo(50, 150);
+        ctx.lineTo(250, 150);
+        ctx.strokeStyle = "red";
+        ctx.lineWidth = 3;
+        ctx.stroke();
+    </script>
+
+    <h2>4. SVG Example</h2>
+        <svg width="300" height="200" style="border:1px solid black;">
+
+        <rect x="70" y="70" width="70" height="70" fill="green" />
+
+        <circle cx="210" cy="70" r="50" fill="skyblue" />
+
+        <line x1="30" y1="150" x2="250" y2="150" stroke="black" stroke-width="3" />
+    </svg>
+</body>
+</html>
